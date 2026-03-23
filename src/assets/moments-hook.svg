@@ -1,0 +1,21 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="40" fill="#E8F5FF"/>
+  <rect x="32" y="32" width="576" height="576" rx="32" fill="url(#bg)"/>
+  <rect x="74" y="80" width="492" height="480" rx="28" fill="#FFFFFF"/>
+  <rect x="108" y="124" width="424" height="74" rx="20" fill="#F0F9FF"/>
+  <text x="134" y="170" fill="#0369A1" font-family="Arial, sans-serif" font-size="34" font-weight="700">回复“马甲”自动发你试穿图</text>
+  <rect x="108" y="228" width="424" height="208" rx="24" fill="#F8FAFC"/>
+  <rect x="134" y="258" width="162" height="148" rx="18" fill="#FDE8D7"/>
+  <rect x="314" y="258" width="188" height="28" rx="14" fill="#E2E8F0"/>
+  <rect x="314" y="306" width="156" height="20" rx="10" fill="#E2E8F0"/>
+  <rect x="314" y="344" width="166" height="20" rx="10" fill="#E2E8F0"/>
+  <rect x="314" y="382" width="132" height="20" rx="10" fill="#E2E8F0"/>
+  <rect x="108" y="466" width="424" height="58" rx="18" fill="#0F172A"/>
+  <text x="208" y="503" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="28" font-weight="700">评论区互动率预计提升 24%</text>
+  <defs>
+    <linearGradient id="bg" x1="32" y1="32" x2="608" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0F9FF"/>
+      <stop offset="1" stop-color="#DBEAFE"/>
+    </linearGradient>
+  </defs>
+</svg>

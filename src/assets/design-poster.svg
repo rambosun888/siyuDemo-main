@@ -1,0 +1,16 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="36" fill="#111827"/>
+  <rect x="60" y="60" width="680" height="680" rx="28" fill="url(#bg)"/>
+  <rect x="126" y="116" width="548" height="386" rx="28" fill="#F8FAFC"/>
+  <rect x="150" y="140" width="500" height="338" rx="22" fill="#E5E7EB"/>
+  <text x="126" y="570" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="52" font-weight="700">老板推荐款</text>
+  <text x="126" y="628" fill="#E5E7EB" font-family="Arial, sans-serif" font-size="28">轻暖不臃肿 · 通勤显瘦 · 当天出库</text>
+  <rect x="126" y="662" width="210" height="52" rx="16" fill="#FFFFFF"/>
+  <text x="158" y="696" fill="#111827" font-family="Arial, sans-serif" font-size="24" font-weight="700">评论区领试穿图</text>
+  <defs>
+    <linearGradient id="bg" x1="60" y1="60" x2="740" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+</svg>

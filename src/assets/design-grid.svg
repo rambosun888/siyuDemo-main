@@ -1,0 +1,19 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="36" fill="#F5F5F4"/>
+  <g clip-path="url(#clip0)">
+    <rect x="44" y="44" width="220" height="220" rx="24" fill="#FDE7D6"/>
+    <rect x="290" y="44" width="220" height="220" rx="24" fill="#E2E8F0"/>
+    <rect x="536" y="44" width="220" height="220" rx="24" fill="#FFE4E6"/>
+    <rect x="44" y="290" width="220" height="220" rx="24" fill="#DBEAFE"/>
+    <rect x="290" y="290" width="220" height="220" rx="24" fill="#FCE7F3"/>
+    <rect x="536" y="290" width="220" height="220" rx="24" fill="#E0F2FE"/>
+    <rect x="44" y="536" width="220" height="220" rx="24" fill="#EDE9FE"/>
+    <rect x="290" y="536" width="220" height="220" rx="24" fill="#FEF3C7"/>
+    <rect x="536" y="536" width="220" height="220" rx="24" fill="#D1FAE5"/>
+  </g>
+  <defs>
+    <clipPath id="clip0">
+      <rect x="44" y="44" width="712" height="712" rx="24" fill="white"/>
+    </clipPath>
+  </defs>
+</svg>

@@ -1,0 +1,21 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="40" fill="#F6E7D7"/>
+  <rect x="36" y="36" width="568" height="568" rx="32" fill="url(#bg)"/>
+  <ellipse cx="456" cy="150" rx="110" ry="64" fill="#FFF3E8"/>
+  <ellipse cx="160" cy="110" rx="76" ry="44" fill="#FFE5CF"/>
+  <rect x="160" y="122" width="290" height="356" rx="120" fill="#5B3A29"/>
+  <rect x="184" y="146" width="242" height="310" rx="104" fill="#D7B08B"/>
+  <rect x="198" y="198" width="214" height="188" rx="44" fill="#F4E8DC"/>
+  <path d="M252 152C252 113.34 283.34 82 322 82C360.66 82 392 113.34 392 152V188H252V152Z" fill="#2E1B12"/>
+  <circle cx="322" cy="148" r="54" fill="#F4C8A8"/>
+  <path d="M268 140C272 110 294 92 322 92C350 92 372 110 376 140C356 128 338 122 322 122C306 122 288 128 268 140Z" fill="#2E1B12"/>
+  <path d="M224 504C255 473 285 458 322 458C359 458 392 472 420 504" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <text x="74" y="514" fill="#7A4E34" font-family="Arial, sans-serif" font-size="42" font-weight="700">今天这件马甲被问爆了</text>
+  <text x="74" y="560" fill="#9B6A4A" font-family="Arial, sans-serif" font-size="24">老板真人推荐 · 通勤显瘦 · 轻暖不臃肿</text>
+  <defs>
+    <linearGradient id="bg" x1="36" y1="36" x2="604" y2="604" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE9D6"/>
+      <stop offset="1" stop-color="#EFD8C3"/>
+    </linearGradient>
+  </defs>
+</svg>
